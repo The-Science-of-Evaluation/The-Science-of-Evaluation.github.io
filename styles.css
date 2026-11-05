@@ -621,8 +621,10 @@ img { max-width: 100%; display: block; }
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
-/* Speakers: 3 per row, each card the same width as an organizer card (1/4 row) */
-.people-grid.speakers {
+/* Speakers (and 9-person organizer lists): 3 per row, each card the same width as an
+   organizer card in the 4-per-row grid (1/4 row) */
+.people-grid.speakers,
+.people-grid.three-up {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   max-width: calc((100% - 60px) * 3 / 4 + 40px);
   margin: 0 auto;
@@ -835,7 +837,8 @@ img { max-width: 100%; display: block; }
   .domains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .topics, .questions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .people-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .people-grid.speakers { max-width: none; }
+  .people-grid.speakers,
+  .people-grid.three-up { max-width: none; }
   .meta { grid-template-columns: repeat(2, 1fr); }
   .sponsor { grid-template-columns: 1fr; }
   .contact-card { grid-template-columns: 1fr; }

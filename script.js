@@ -15,7 +15,7 @@
     return node;
   }
 
-  function renderPerson(p) {
+  function renderPerson(p, showRole, root) {
     const wrap = el("article", "person");
 
     const photo = el("div", "photo");
@@ -23,7 +23,7 @@
       const img = document.createElement("img");
       img.alt = p.name;
       img.loading = "lazy";
-      img.src = p.photo;
+      img.src = root + p.photo;
       img.onerror = () => {
         photo.classList.add("placeholder");
         photo.setAttribute("data-initials", initials(p.name));
@@ -37,7 +37,7 @@
     wrap.appendChild(photo);
 
     wrap.appendChild(el("h4", "", p.name));
-    wrap.appendChild(el("p", "aff", p.role ? `${p.role} · ${p.aff}` : p.aff));
+    wrap.appendChild(el("p", "aff", showRole && p.role ? `${p.role} · ${p.aff}` : p.aff));
 
     if (p.url) {
       const a = el("a", "weblink", "Website →");
@@ -49,12 +49,21 @@
     return wrap;
   }
 
-  function mountPeople(id, people) {
-    const root = document.getElementById(id);
-    if (!root) return;
+  // Renders the people listed for this page's edition (see data.js) into the grid `id`.
+  function mountPeople(id, key, showRole) {
+    const grid = document.getElementById(id);
+    if (!grid) return;
+    const people = window.SOE_PEOPLE || {};
+    const editions = window.SOE_EDITIONS || {};
+    const edition = editions[document.body.dataset.edition || "main"] || {};
+    const root = document.body.dataset.root || "";
     const frag = document.createDocumentFragment();
-    people.forEach(p => frag.appendChild(renderPerson(p)));
-    root.appendChild(frag);
+    (edition[key] || []).forEach(pid => {
+      const p = people[pid];
+      if (p) frag.appendChild(renderPerson(p, showRole, root));
+      else console.warn("Unknown person id in data.js:", pid);
+    });
+    grid.appendChild(frag);
   }
 
   // Hero "wind": streamlines drifting left to right, echoing the workshop figure in
@@ -152,8 +161,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    mountPeople("speakers-grid", window.SOE_SPEAKERS || []);
-    mountPeople("organizers-grid", window.SOE_ORGANIZERS || []);
+    mountPeople("speakers-grid", "speakers", false);
+    mountPeople("organizers-grid", "organizers", true);
     initHeroWind();
   });
 })();
