@@ -1,17 +1,16 @@
-// People shared by every version of the site. Photo paths are relative to the site root
-// (pages in subfolders set <body data-root="../">). If a photo file is missing the renderer
-// falls back to a placeholder with initials. `role` is shown only on organizer cards.
+// People shared by every page of the site. Photo paths are relative to the site root.
+// The page shows `aff` only; `role` is not displayed.
 
 window.SOE_PEOPLE = {
   // Speakers and panelists
   shuran_song:       { name: "Shuran Song",       aff: "Stanford University",                  photo: "assets/speakers/shuran_song.jpg",       url: "https://shurans.github.io/" },
   manling_li:        { name: "Manling Li",        aff: "Northwestern University",              photo: "assets/speakers/manling_li.jpg",        url: "https://limanling.github.io/" },
-  tianxing_chen:     { name: "Tianxing Chen",     aff: "Xspark AI & HKU", role: "Co-founder & PhD Student", photo: "assets/speakers/tianxing_chen.jpg", url: "https://tianxingchen.github.io/" },
+  tianxing_chen:     { name: "Tianxing Chen",     aff: "WondayAI", photo: "assets/speakers/tianxing_chen.jpg?v=2", url: "https://tianxingchen.github.io/" },
   ranjay_krishna:    { name: "Ranjay Krishna",    aff: "University of Washington & Microsoft", photo: "assets/speakers/ranjay_krishna.jpg",    url: "https://ranjaykrishna.com/" },
   ziwei_liu:         { name: "Ziwei Liu",         aff: "NTU & Ropedia",                        photo: "assets/speakers/ziwei_liu.jpg",         url: "https://liuziwei7.github.io/" },
   jiawei_gu:         { name: "Jiawei Gu",         aff: "University of Washington",             photo: "assets/speakers/jiawei_gu.jpg",         url: "https://kuvvius.github.io/" },
   yunzhu_li:         { name: "Yunzhu Li",         aff: "Columbia University",                  photo: "assets/speakers/yunzhu_li.jpg",         url: "https://yunzhuli.github.io/" },
-  matthias_niessner: { name: "Matthias Nießner",  aff: "Technical University of Munich",       photo: "assets/speakers/matthias_niessner.jpg", url: "https://www.niessnerlab.org/members/matthias_niessner/profile.html" },
+  matthias_niessner: { name: "Matthias Nießner",  aff: "Technical University of Munich & SpAItial",       photo: "assets/speakers/matthias_niessner.jpg", url: "https://www.niessnerlab.org/members/matthias_niessner/profile.html" },
 
   // Organizers
   ziqi_huang:  { name: "Ziqi Huang",  aff: "Nanyang Technological University", role: "Postdoctoral Fellow", photo: "assets/organizers/ziqi_huang.jpg",  url: "https://ziqihuangg.github.io/" },
