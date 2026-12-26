@@ -25,3 +25,19 @@ section{margin-top:28px}h2{font-size:27px;font-weight:700;margin-bottom:10px}.ex
 @media(max-width:760px){h1{font-size:44px}.people{grid-template-columns:repeat(2,1fr)}.org .person{width:calc((100% - 18px)/2)}.sch td:first-child{width:112px}}
 .brk{flex-basis:100%;height:0}.org{row-gap:0;margin-bottom:-24px}.org .person{margin-bottom:24px}@media(max-width:480px){.top nav a{display:none}.top nav a:nth-child(2){display:inline}}
 @media(min-width:761px){.wrap{max-width:none;width:min(1112px,84vw);padding-left:0;padding-right:0}}
+
+/* Full-width sections, alternating backgrounds */
+main.wrap{width:100%;max-width:none;padding:0}
+main>section{margin:0;padding:60px max(24px,calc((100% - 1112px)/2)) 64px}
+@media(min-width:761px){main>section{padding-left:max(8vw,calc((100% - 1112px)/2));padding-right:max(8vw,calc((100% - 1112px)/2))}}
+h2{font-size:36px;margin-bottom:22px;line-height:1.1}
+#call,#speakers,#organizers{background:#e4eff3}
+#dates .two{gap:12px 72px}#dates td{padding:10px 0}
+.ex>div,.q>div{border:0;padding:0}
+.q{display:block;margin:26px 0 0;border-top:1px solid var(--line)}.q>div{display:grid;grid-template-columns:200px 1fr;padding:12px 0;border-bottom:1px solid var(--line)}.q h3{font-family:var(--head);font-size:21px;line-height:1.2}.q p{margin:0;font-size:17px}
+.ex{gap:16px 40px;margin:26px 0}.ex h3{font-family:var(--head);font-size:21px;margin-bottom:8px}
+#call{--line:#bfd3dc}
+.sch th{color:var(--ink);font-family:var(--head);font-size:20px;border-bottom:2px solid var(--ink)}.sch tr+tr th{padding-top:36px}.sch td{padding:9px 0}
+#contact,footer{background:#fff}footer{margin:0}
+@media(max-width:760px){main>section{padding-top:40px;padding-bottom:44px}h2{font-size:30px}.q>div{grid-template-columns:1fr;gap:2px}#dates .two{gap:28px}}
+@media(max-width:760px){.people{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px}.org{gap:0 12px}.org .person{width:calc((100% - 24.1px)/3);margin-bottom:20px}.org{margin-bottom:-20px}.brk{display:none}.people .person{font-size:14px}.people .person span{font-size:12px}}
