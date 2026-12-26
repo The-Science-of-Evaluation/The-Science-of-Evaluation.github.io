@@ -25,13 +25,8 @@ window.SOE_PEOPLE = {
 };
 
 // Who appears on each page, in display order. A page picks its lineup with
-// <body data-edition="...">; pages without one use "main".
+// <body data-edition="...">.
 window.SOE_EDITIONS = {
-  // https://the-science-of-evaluation.github.io/
-  main: {
-    speakers:   ["shuran_song", "manling_li", "tianxing_chen", "ranjay_krishna", "ziwei_liu", "jiawei_gu"],
-    organizers: ["ziqi_huang", "shulin_tian", "enxin_song", "xinyu_lin", "jianwen_xie", "sharon_li", "wenhu_chen", "jiajun_wu"],
-  },
   // https://the-science-of-evaluation.github.io/cvpr2027/
   cvpr2027: {
     speakers:   ["manling_li", "yunzhu_li", "matthias_niessner", "ziwei_liu", "ranjay_krishna", "jiawei_gu"],

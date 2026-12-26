@@ -55,7 +55,7 @@
     if (!grid) return;
     const people = window.SOE_PEOPLE || {};
     const editions = window.SOE_EDITIONS || {};
-    const edition = editions[document.body.dataset.edition || "main"] || {};
+    const edition = editions[document.body.dataset.edition] || {};
     const root = document.body.dataset.root || "";
     const frag = document.createDocumentFragment();
     (edition[key] || []).forEach(pid => {
