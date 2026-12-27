@@ -41,3 +41,11 @@ h2{font-size:36px;margin-bottom:22px;line-height:1.1}
 #contact,footer{background:#fff}footer{margin:0}
 @media(max-width:760px){main>section{padding-top:40px;padding-bottom:44px}h2{font-size:30px}.q>div{grid-template-columns:1fr;gap:2px}#dates .two{gap:28px}}
 @media(max-width:760px){.people{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 12px}.org{gap:0 12px}.org .person{width:calc((100% - 24.1px)/3);margin-bottom:20px}.org{margin-bottom:-20px}.brk{display:none}.people .person{font-size:14px}.people .person span{font-size:12px}}
+
+/* Hero caption */
+.facts div{grid-template-columns:182px 1fr}
+@media(max-width:760px){.facts div{grid-template-columns:168px 1fr;font-size:16px}}
+@media(max-width:420px){.facts div{grid-template-columns:150px 1fr;font-size:14.5px}}
+.motto{font-family:var(--head);font-size:18px;line-height:1.35;margin-top:10px;text-wrap:pretty}.motto b{font-weight:700}
+@media(max-width:760px){.motto{font-size:17px}}
+@media(max-width:480px){#dates td:not(.fine){font-size:14.5px;letter-spacing:-.01em;white-space:nowrap}#dates td+td{padding-left:8px}}
