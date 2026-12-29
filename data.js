@@ -9,7 +9,7 @@ window.SOE_PEOPLE = {
   ranjay_krishna:    { name: "Ranjay Krishna",    aff: "University of Washington & Microsoft", photo: "assets/speakers/ranjay_krishna.jpg",    url: "https://ranjaykrishna.com/" },
   ziwei_liu:         { name: "Ziwei Liu",         aff: "NTU & Ropedia",                        photo: "assets/speakers/ziwei_liu.jpg",         url: "https://liuziwei7.github.io/" },
   jiawei_gu:         { name: "Jiawei Gu",         aff: "University of Washington",             photo: "assets/speakers/jiawei_gu.jpg",         url: "https://kuvvius.github.io/" },
-  yunzhu_li:         { name: "Yunzhu Li",         aff: "Columbia University",                  photo: "assets/speakers/yunzhu_li.jpg",         url: "https://yunzhuli.github.io/" },
+  yunzhu_li:         { name: "Yunzhu Li",         aff: "Columbia University & World Labs",     photo: "assets/speakers/yunzhu_li.jpg",         url: "https://yunzhuli.github.io/" },
   matthias_niessner: { name: "Matthias Nießner",  aff: "Technical University of Munich & SpAItial",       photo: "assets/speakers/matthias_niessner.jpg", url: "https://www.niessnerlab.org/members/matthias_niessner/profile.html" },
 
   // Organizers
